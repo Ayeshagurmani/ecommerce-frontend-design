@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Brand – Shop</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/shop.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/Layout/Brand/logo-colored.svg" alt="Brand"/>
+    </a>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"/>
+      <select>
+        <option>All category</option>
+        <option>Electronics</option>
+      </select>
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="topbar-actions">
+      <a class="t-action" href="#"><i class="fa-regular fa-user"></i><span>Profile</span></a>
+      <a class="t-action" href="#"><i class="fa-regular fa-comment-dots"></i><span>Message</span></a>
+      <a class="t-action" href="#"><i class="fa-regular fa-heart"></i><span>Orders</span></a>
+      <a class="t-action" href="cart.html">
+        <div class="cart-icon-wrap">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge">3</span>
+        </div>
+        <span>My cart</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar" aria-label="Main navigation">
+  <div class="navbar-inner">
+    <div class="nav-allcat"><i class="fa-solid fa-bars"></i>&nbsp; All category</div>
+    <div class="navbar-links">
+      <a href="#">Hot offers</a>
+      <a href="#">Gift boxes</a>
+      <a href="#">Projects</a>
+      <a href="#" class="has-dropdown">Menu item</a>
+      <a href="#" class="has-dropdown">Help</a>
+    </div>
+    <div class="nav-right">
+      <select><option>English, USD</option></select>
+      <div class="ship-to">
+        <img src="assets/Layout1/Image/flags/DE@2x.png" alt="Germany flag"/> Ship to &nbsp;▾
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="sep">›</span>
+  <a href="#">Clothings</a>
+  <span class="sep">›</span>
+  <a href="#">Men's wear</a>
+  <span class="sep">›</span>
+  <span>Summer clothing</span>
+</nav>
+
+<!-- SHOP LAYOUT -->
+<div class="shop-wrap">
+
+  <!-- SIDEBAR FILTERS -->
+  <aside class="sidebar" aria-label="Product filters">
+
+    <div class="sidebar-sec">
+      <div class="sidebar-head">Category <i class="fa-solid fa-chevron-up"></i></div>
+      <a class="sidebar-catlink active" href="#">Mobile accessory</a>
+      <a class="sidebar-catlink" href="#">Electronics</a>
+      <a class="sidebar-catlink" href="#">Smartphones</a>
+      <a class="sidebar-catlink" href="#">Modern tech</a>
+      <span class="sidebar-link">See all</span>
+    </div>
+
+    <div class="sidebar-sec">
+      <div class="sidebar-head">Brands <i class="fa-solid fa-chevron-up"></i></div>
+      <label class="sidebar-row"><input type="checkbox" checked/> Samsung</label>
+      <label class="sidebar-row"><input type="checkbox" checked/> Apple</label>
+      <label class="sidebar-row"><input type="checkbox"/> Huawei</label>
+      <label class="sidebar-row"><input type="checkbox" checked/> Pocco</label>
+      <label class="sidebar-row"><input type="checkbox"/> Lenovo</label>
+      <span class="sidebar-link">See all</span>
+    </div>
+
+    <div class="sidebar-sec">
+      <div class="sidebar-head">Features <i class="fa-solid fa-chevron-up"></i></div>
+      <label class="sidebar-row"><input type="checkbox" checked/> Metallic</label>
+      <label class="sidebar-row"><input type="checkbox"/> Plastic cover</label>
+      <label class="sidebar-row"><input type="checkbox"/> 8GB Ram</label>
+      <label class="sidebar-row"><input type="checkbox"/> Super power</label>
+      <label class="sidebar-row"><input type="checkbox"/> Large Memory</label>
+      <span class="sidebar-link">See all</span>
+    </div>
+
+    <div class="sidebar-sec">
+      <div class="sidebar-head">Price range <i class="fa-solid fa-chevron-up"></i></div>
+      <input type="range" class="price-slider" min="0" max="999999" value="700000"/>
+      <div class="price-inputs">
+        <input type="number" placeholder="Min" value="0"/>
+        <input type="number" placeholder="Max" value="999999"/>
+      </div>
+      <button class="price-apply">Apply</button>
+    </div>
+
+    <div class="sidebar-sec">
+      <div class="sidebar-head">Condition <i class="fa-solid fa-chevron-up"></i></div>
+      <label class="sidebar-row"><input type="radio" name="cond" checked/> Any</label>
+      <label class="sidebar-row"><input type="radio" name="cond"/> Refurbished</label>
+      <label class="sidebar-row"><input type="radio" name="cond"/> Brand new</label>
+      <label class="sidebar-row"><input type="radio" name="cond"/> Old items</label>
+    </div>
+
+    <div class="sidebar-sec">
+      <div class="sidebar-head">Ratings <i class="fa-solid fa-chevron-up"></i></div>
+      <label class="sidebar-row"><input type="checkbox"/> <span class="stars">★★★★★</span></label>
+      <label class="sidebar-row"><input type="checkbox"/> <span class="stars">★★★★</span><span class="stars-empty">★</span></label>
+      <label class="sidebar-row"><input type="checkbox"/> <span class="stars">★★★</span><span class="stars-empty">★★</span></label>
+      <label class="sidebar-row"><input type="checkbox"/> <span class="stars">★★</span><span class="stars-empty">★★★</span></label>
+    </div>
+
+    <div class="sidebar-sec sidebar-sec--no-border">
+      <div class="sidebar-head">Manufacturer <i class="fa-solid fa-chevron-down"></i></div>
+    </div>
+
+  </aside>
+
+  <!-- SHOP CONTENT -->
+  <div class="shop-content">
+
+    <!-- TOOLBAR -->
+    <div class="shop-toolbar">
+      <span class="result-txt"><strong>12,911 items</strong> in <strong>Mobile accessory</strong></span>
+      <div class="toolbar-right">
+        <label class="verified-label">
+          <input type="checkbox" id="verCb"/> Verified only
+        </label>
+        <select class="sort-sel">
+          <option>Featured</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+        <div class="view-btns">
+          <button class="view-btn active" id="gridBtn" onclick="setView('grid')" aria-label="Grid view">
+            <i class="fa-solid fa-grip"></i>
+          </button>
+          <button class="view-btn" id="listBtn" onclick="setView('list')" aria-label="List view">
+            <i class="fa-solid fa-list"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACTIVE FILTER CHIPS -->
+    <div class="filter-chips">
+      <div class="chip">Samsung <span class="chip-close" onclick="this.closest('.chip').remove()">✕</span></div>
+      <div class="chip">Apple <span class="chip-close" onclick="this.closest('.chip').remove()">✕</span></div>
+      <div class="chip">Poco <span class="chip-close" onclick="this.closest('.chip').remove()">✕</span></div>
+      <div class="chip">Metallic <span class="chip-close" onclick="this.closest('.chip').remove()">✕</span></div>
+      <div class="chip">4 star <span class="chip-close" onclick="this.closest('.chip').remove()">✕</span></div>
+      <div class="chip">3 star <span class="chip-close" onclick="this.closest('.chip').remove()">✕</span></div>
+      <a href="#" class="clear-all-link" onclick="document.querySelectorAll('.chip').forEach(c=>c.remove());return false">Clear all filter</a>
+    </div>
+
+    <!-- PRODUCT GRID VIEW -->
+    <div class="products-grid" id="gridView">
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/image 85.png" alt="GoPro HERO6 4K Action Camera Black"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50 <span class="prod-old">$1128.00</span></div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">GoPro HERO6 4K Action Camera – Black</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/8.png" alt="Xiaomi Redmi Note 11 Smartphone"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50 <span class="prod-old">$1128.00</span></div>
+            <div class="prod-rating"><span class="stars-sm">★★★</span><small class="rating-num">5.9</small></div>
+            <div class="prod-name">Xiaomi Redmi Note 11 Smartphone</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/image 86.png" alt="Samsung Galaxy Tab S8 Tablet"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50</div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">Samsung Galaxy Tab S8 Tablet</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/image 32.png" alt="Apple MacBook Pro 14-inch Laptop"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50 <span class="prod-old">$1128.00</span></div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">Apple MacBook Pro 14-inch Laptop</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/6.png" alt="Razer Gaming Headset with RGB"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50 <span class="prod-old">$1128.00</span></div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">Razer Gaming Headset with RGB</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/image 29.png" alt="Sony Alpha A7 III Mirrorless Camera"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50 <span class="prod-old">$1128.00</span></div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">Sony Alpha A7 III Mirrorless Camera</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/image 23.png" alt="Apple Watch Series 8 Smartwatch"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50 <span class="prod-old">$1128.00</span></div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">Apple Watch Series 8 Smartwatch</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/image 34.png" alt="Philips Smart Electric Kettle 1.7L"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50</div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">Philips Smart Electric Kettle 1.7L</div>
+          </div>
+        </a>
+      </article>
+      <article class="prod-card">
+        <a href="product.html">
+          <div class="prod-card-img-wrap">
+            <img class="prod-card-img" src="assets/Image/tech/image 33.png" alt="Sony WH-1000XM5 Wireless Headphones"/>
+            <button class="prod-heart" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-price">$99.50 <span class="prod-old">$1128.00</span></div>
+            <div class="prod-rating"><span class="stars-sm">★★★★</span><small class="rating-num">7.5</small></div>
+            <div class="prod-name">Sony WH-1000XM5 Wireless Headphones</div>
+          </div>
+        </a>
+      </article>
+    </div>
+
+    <!-- PRODUCT LIST VIEW -->
+    <div class="products-list hidden" id="listView">
+      <div class="list-item">
+        <img src="assets/Image/tech/image 85.png" alt="GoPro HERO6 4K Action Camera Black"/>
+        <div class="list-info">
+          <h4>GoPro HERO6 4K Action Camera – Black</h4>
+          <div class="list-prices"><span class="list-price">$998.00</span><span class="list-old">$1128.00</span></div>
+          <div class="list-meta"><span class="stars-sm">★★★★</span><small>7.5 · 154 orders</small><span class="badge-free">Free Shipping</span></div>
+          <p class="list-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+          <a href="product.html" class="list-link">View details</a>
+        </div>
+        <button class="prod-heart prod-heart--list" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+      </div>
+      <div class="list-item">
+        <img src="assets/Image/tech/8.png" alt="Xiaomi Redmi Note 11 Smartphone"/>
+        <div class="list-info">
+          <h4>Xiaomi Redmi Note 11 Smartphone</h4>
+          <div class="list-prices"><span class="list-price">$998.00</span></div>
+          <div class="list-meta"><span class="stars-sm">★★★★</span><small>7.5 · 154 orders</small><span class="badge-free">Free Shipping</span></div>
+          <p class="list-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product.html" class="list-link">View details</a>
+        </div>
+        <button class="prod-heart prod-heart--list" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+      </div>
+      <div class="list-item">
+        <img src="assets/Image/tech/image 86.png" alt="Samsung Galaxy Tab S8 Tablet"/>
+        <div class="list-info">
+          <h4>Samsung Galaxy Tab S8 Tablet</h4>
+          <div class="list-prices"><span class="list-price">$998.00</span></div>
+          <div class="list-meta"><span class="stars-sm">★★★★</span><small>7.5 · 154 orders</small><span class="badge-free">Free Shipping</span></div>
+          <p class="list-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product.html" class="list-link">View details</a>
+        </div>
+        <button class="prod-heart prod-heart--list" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+      </div>
+      <div class="list-item">
+        <img src="assets/Image/tech/image 32.png" alt="Apple MacBook Pro 14-inch Laptop"/>
+        <div class="list-info">
+          <h4>Apple MacBook Pro 14-inch Laptop</h4>
+          <div class="list-prices"><span class="list-price">$998.00</span><span class="list-old">$1128.00</span></div>
+          <div class="list-meta"><span class="stars-sm">★★★★</span><small>7.5 · 154 orders</small><span class="badge-free">Free Shipping</span></div>
+          <p class="list-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product.html" class="list-link">View details</a>
+        </div>
+        <button class="prod-heart prod-heart--list" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+      </div>
+      <div class="list-item">
+        <img src="assets/Image/tech/image 23.png" alt="Apple Watch Series 8 Smartwatch"/>
+        <div class="list-info">
+          <h4>Apple Watch Series 8 Smartwatch</h4>
+          <div class="list-prices"><span class="list-price">$998.00</span></div>
+          <div class="list-meta"><span class="stars-sm">★★★★</span><small>7.5 · 154 orders</small><span class="badge-free">Free Shipping</span></div>
+          <p class="list-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product.html" class="list-link">View details</a>
+        </div>
+        <button class="prod-heart prod-heart--list" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+      </div>
+      <div class="list-item">
+        <img src="assets/Image/tech/image 33.png" alt="Sony WH-1000XM5 Wireless Headphones"/>
+        <div class="list-info">
+          <h4>Sony WH-1000XM5 Wireless Headphones</h4>
+          <div class="list-prices"><span class="list-price">$998.00</span></div>
+          <div class="list-meta"><span class="stars-sm">★★★★</span><small>7.5 · 154 orders</small><span class="badge-free">Free Shipping</span></div>
+          <p class="list-desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          <a href="product.html" class="list-link">View details</a>
+        </div>
+        <button class="prod-heart prod-heart--list" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+      </div>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <div class="show-row">Show <select><option>10</option><option>20</option><option>50</option></select></div>
+      <button class="pager-btn" aria-label="Previous page"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="pager-btn active" aria-current="page">1</button>
+      <button class="pager-btn">2</button>
+      <button class="pager-btn">3</button>
+      <button class="pager-btn" aria-label="Next page"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+  </div><!-- end shop-content -->
+</div><!-- end shop-wrap -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-newsletter">
+    <h3>Subscribe on our newsletter</h3>
+    <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+    <form class="newsletter-form" onsubmit="return false">
+      <input type="email" placeholder="✉  Email"/>
+      <button>Subscribe</button>
+    </form>
+  </div>
+  <div class="footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/Layout/Brand/logo-colored.png" alt="Brand"/>
+        <p>Best information about the company goes here but now lorem ipsum is</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+      <div class="footer-col"><h4>Partnership</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+      <div class="footer-col"><h4>Information</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Money Refund</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact us</a></li></ul></div>
+      <div class="footer-col"><h4>For users</h4><ul><li><a href="#">Login</a></li><li><a href="#">Register</a></li><li><a href="#">Settings</a></li><li><a href="#">My Orders</a></li></ul></div>
+      <div class="footer-app">
+        <h4>Get app</h4>
+        <div class="app-btn"><i class="fa-brands fa-apple"></i><div><small>Download on the</small><strong>App Store</strong></div></div>
+        <div class="app-btn"><i class="fa-brands fa-google-play"></i><div><small>GET IT ON</small><strong>Google Play</strong></div></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2023 Ecommerce.</span>
+      <div class="lang"><img src="assets/Layout1/Image/flags/DE@2x.png" alt="Language flag"/> English &nbsp;▾</div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

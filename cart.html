@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Brand – My Cart</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/cart.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/Layout/Brand/logo-colored.svg" alt="Brand"/>
+    </a>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"/>
+      <select>
+        <option>All category</option>
+        <option>Electronics</option>
+      </select>
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="topbar-actions">
+      <a class="t-action" href="#"><i class="fa-regular fa-user"></i><span>Profile</span></a>
+      <a class="t-action" href="#"><i class="fa-regular fa-comment-dots"></i><span>Message</span></a>
+      <a class="t-action" href="#"><i class="fa-regular fa-heart"></i><span>Orders</span></a>
+      <a class="t-action" href="cart.html">
+        <div class="cart-icon-wrap">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge">3</span>
+        </div>
+        <span>My cart</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- CART CONTENT -->
+<div class="cart-wrap">
+
+  <!-- CART MAIN COLUMN -->
+  <main class="cart-main-col">
+    <h2 class="cart-title">My cart (3)</h2>
+
+    <!-- CART ITEMS LIST -->
+    <ul class="cart-items-box">
+
+      <li class="cart-item">
+        <img src="assets/Layout/alibaba/Image/cloth/2 1.png" alt="T-shirts with multiple colors for men and lady"/>
+        <div class="ci-info">
+          <h4>T-shirts with multiple colors, for men and lady</h4>
+          <p class="ci-meta">Size: medium, Color: blue, &nbsp;Material: Plastic</p>
+          <p class="ci-seller">Seller: Artel Market</p>
+          <div class="ci-actions">
+            <button class="btn-or" onclick="removeItem(this)">Remove</button>
+            <button class="btn-ob">Save for later</button>
+          </div>
+        </div>
+        <div class="ci-right">
+          <div class="ci-price">$78.99</div>
+          <div class="qty-wrap">
+            Qty: <select class="qty-sel" aria-label="Quantity">
+              <option>1</option>
+              <option selected>9</option>
+              <option>3</option>
+            </select>
+          </div>
+        </div>
+      </li>
+
+      <li class="cart-item">
+        <img src="assets/Layout/alibaba/Image/cloth/Bitmap (2).png" alt="T-shirts with multiple colors for men and lady"/>
+        <div class="ci-info">
+          <h4>T-shirts with multiple colors, for men and lady</h4>
+          <p class="ci-meta">Size: medium, Color: blue, &nbsp;Material: Plastic</p>
+          <p class="ci-seller">Seller: Best factory LLC</p>
+          <div class="ci-actions">
+            <button class="btn-or" onclick="removeItem(this)">Remove</button>
+            <button class="btn-ob">Save for later</button>
+          </div>
+        </div>
+        <div class="ci-right">
+          <div class="ci-price">$39.00</div>
+          <div class="qty-wrap">
+            Qty: <select class="qty-sel" aria-label="Quantity">
+              <option>1</option>
+              <option>2</option>
+              <option selected>3</option>
+            </select>
+          </div>
+        </div>
+      </li>
+
+      <li class="cart-item">
+        <img src="assets/Image/interior/image 93.png" alt="Home interior item"/>
+        <div class="ci-info">
+          <h4>T-shirts with multiple colors, for men and lady</h4>
+          <p class="ci-meta">Size: medium, Color: blue, &nbsp;Material: Plastic</p>
+          <p class="ci-seller">Seller: Artel Market</p>
+          <div class="ci-actions">
+            <button class="btn-or" onclick="removeItem(this)">Remove</button>
+            <button class="btn-ob">Save for later</button>
+          </div>
+        </div>
+        <div class="ci-right">
+          <div class="ci-price">$170.50</div>
+          <div class="qty-wrap">
+            Qty: <select class="qty-sel" aria-label="Quantity">
+              <option selected>1</option>
+              <option>2</option>
+              <option>3</option>
+            </select>
+          </div>
+        </div>
+      </li>
+
+    </ul><!-- end cart-items-box -->
+
+    <!-- CART FOOTER ACTIONS -->
+    <div class="cart-foot">
+      <a href="shop.html" class="btn-blue cart-back-btn">
+        <i class="fa-solid fa-arrow-left"></i> Back to shop
+      </a>
+      <button class="btn-or" onclick="document.querySelectorAll('.cart-item').forEach(i=>i.remove())">Remove all</button>
+    </div>
+
+    <!-- TRUST STRIP -->
+    <div class="trust-strip">
+      <div class="trust-item">
+        <i class="fa-solid fa-lock"></i>
+        <div><strong>Secure payment</strong><p>Have you ever finally just</p></div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-regular fa-comment-dots"></i>
+        <div><strong>Customer support</strong><p>Have you ever finally just</p></div>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-truck"></i>
+        <div><strong>Free delivery</strong><p>Have you ever finally just</p></div>
+      </div>
+    </div>
+
+    <!-- SAVED FOR LATER -->
+    <div class="saved-sec">
+      <h3>Saved for later</h3>
+      <ul class="saved-grid">
+        <li class="saved-card">
+          <img src="assets/Image/tech/image 86.png" alt="GoPro HERO6 4K Action Camera Black"/>
+          <div class="saved-info">
+            <p class="saved-price">$99.50</p>
+            <p class="saved-name">GoPro HERO6 4K Action Camera – Black</p>
+            <div class="saved-actions">
+              <button class="btn-ob saved-move-btn"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+          </div>
+        </li>
+        <li class="saved-card">
+          <img src="assets/Image/tech/image 85.png" alt="Sony Alpha Camera"/>
+          <div class="saved-info">
+            <p class="saved-price">$99.50</p>
+            <p class="saved-name">GoPro HERO6 4K Action Camera – Black</p>
+            <div class="saved-actions">
+              <button class="btn-ob saved-move-btn"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+          </div>
+        </li>
+        <li class="saved-card">
+          <img src="assets/Image/tech/image 23.png" alt="Apple Watch smartwatch"/>
+          <div class="saved-info">
+            <p class="saved-price">$99.50</p>
+            <p class="saved-name">GoPro HERO6 4K Action Camera – Black</p>
+            <div class="saved-actions">
+              <button class="btn-ob saved-move-btn"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+          </div>
+        </li>
+        <li class="saved-card">
+          <img src="assets/Image/tech/image 32.png" alt="MacBook laptop"/>
+          <div class="saved-info">
+            <p class="saved-price">$99.50</p>
+            <p class="saved-name">GoPro HERO6 4K Action Camera – Black</p>
+            <div class="saved-actions">
+              <button class="btn-ob saved-move-btn"><i class="fa-solid fa-cart-shopping"></i> Move to cart</button>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- PROMO BANNER -->
+    <div class="promo-banner">
+      <div>
+        <h3>Super discount on more than 100 USD</h3>
+        <p>Have you ever finally just write dummy info</p>
+      </div>
+      <button class="btn-orange">Shop now</button>
+    </div>
+
+  </main><!-- end cart-main-col -->
+
+  <!-- ORDER SUMMARY -->
+  <aside class="order-sum" aria-label="Order summary">
+    <div class="coupon-row">
+      <p>Have a coupon?</p>
+      <div class="coupon-input">
+        <input type="text" placeholder="Add coupon" aria-label="Coupon code"/>
+        <button>Apply</button>
+      </div>
+    </div>
+    <div class="sum-rows">
+      <div class="sum-row"><span>Subtotal:</span><span>$1403.97</span></div>
+      <div class="sum-row"><span>Discount:</span><span class="sum-discount">– $60.00</span></div>
+      <div class="sum-row"><span>Tax:</span><span class="sum-tax">+ $14.00</span></div>
+    </div>
+    <div class="sum-total"><span>Total:</span><span>$1357.97</span></div>
+    <button class="btn-green" onclick="alert('Proceeding to checkout!')">Checkout</button>
+    <div class="pay-icons">
+      <span class="pay-badge">AMEX</span>
+      <span class="pay-badge">MC</span>
+      <span class="pay-badge">PayPal</span>
+      <span class="pay-badge">VISA</span>
+      <span class="pay-badge">Apple Pay</span>
+    </div>
+  </aside>
+
+</div><!-- end cart-wrap -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-newsletter">
+    <h3>Subscribe on our newsletter</h3>
+    <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+    <form class="newsletter-form" onsubmit="return false">
+      <input type="email" placeholder="✉  Email"/>
+      <button>Subscribe</button>
+    </form>
+  </div>
+  <div class="footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/Layout/Brand/logo-colored.png" alt="Brand"/>
+        <p>Best information about the company goes here but now lorem ipsum is</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+      <div class="footer-col"><h4>Partnership</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+      <div class="footer-col"><h4>Information</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Money Refund</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact us</a></li></ul></div>
+      <div class="footer-col"><h4>For users</h4><ul><li><a href="#">Login</a></li><li><a href="#">Register</a></li><li><a href="#">Settings</a></li><li><a href="#">My Orders</a></li></ul></div>
+      <div class="footer-app">
+        <h4>Get app</h4>
+        <div class="app-btn"><i class="fa-brands fa-apple"></i><div><small>Download on the</small><strong>App Store</strong></div></div>
+        <div class="app-btn"><i class="fa-brands fa-google-play"></i><div><small>GET IT ON</small><strong>Google Play</strong></div></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2023 Ecommerce.</span>
+      <div class="lang"><img src="assets/Layout1/Image/flags/DE@2x.png" alt="Language flag"/> English &nbsp;▾</div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

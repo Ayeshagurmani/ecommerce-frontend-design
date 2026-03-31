@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Brand – Product Detail</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/product.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/Layout/Brand/logo-colored.svg" alt="Brand"/>
+    </a>
+    <div class="search-bar">
+      <input type="text" placeholder="Search"/>
+      <select>
+        <option>All category</option>
+        <option>Electronics</option>
+      </select>
+      <button class="search-btn">Search</button>
+    </div>
+    <div class="topbar-actions">
+      <a class="t-action" href="#"><i class="fa-regular fa-user"></i><span>Profile</span></a>
+      <a class="t-action" href="#"><i class="fa-regular fa-comment-dots"></i><span>Message</span></a>
+      <a class="t-action" href="#"><i class="fa-regular fa-heart"></i><span>Orders</span></a>
+      <a class="t-action" href="cart.html">
+        <div class="cart-icon-wrap">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge">3</span>
+        </div>
+        <span>My cart</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar" aria-label="Main navigation">
+  <div class="navbar-inner">
+    <div class="nav-allcat"><i class="fa-solid fa-bars"></i>&nbsp; All category</div>
+    <div class="navbar-links">
+      <a href="#">Hot offers</a>
+      <a href="#">Gift boxes</a>
+      <a href="#">Projects</a>
+      <a href="#" class="has-dropdown">Menu item</a>
+      <a href="#" class="has-dropdown">Help</a>
+    </div>
+    <div class="nav-right">
+      <select><option>English, USD</option></select>
+      <div class="ship-to">
+        <img src="assets/Layout1/Image/flags/DE@2x.png" alt="Germany flag"/> Ship to &nbsp;▾
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="sep">›</span>
+  <a href="#">Clothings</a>
+  <span class="sep">›</span>
+  <a href="#">Men's wear</a>
+  <span class="sep">›</span>
+  <span>Summer clothing</span>
+</nav>
+
+<!-- PRODUCT DETAIL -->
+<main class="pd-wrap">
+
+  <!-- MAIN PRODUCT BOX -->
+  <div class="pd-main">
+
+    <!-- PRODUCT IMAGES -->
+    <figure class="pd-imgs">
+      <div class="main-img">
+        <img src="assets/Layout/alibaba/Image/cloth/2 1.png" alt="Mens Long Sleeve T-shirt Cotton Base Layer" id="mainImg"/>
+      </div>
+      <div class="thumb-row" role="list" aria-label="Product image thumbnails">
+        <img role="listitem" class="thumb active" src="assets/Layout/alibaba/Image/cloth/2 1.png" alt="Product view 1" onclick="switchImg(this,'assets/Layout/alibaba/Image/cloth/2 1.png')"/>
+        <img role="listitem" class="thumb" src="assets/Layout/alibaba/Image/cloth/Bitmap.png" alt="Product view 2" onclick="switchImg(this,'assets/Layout/alibaba/Image/cloth/Bitmap.png')"/>
+        <img role="listitem" class="thumb" src="assets/Layout/alibaba/Image/cloth/Bitmap (2).png" alt="Product view 3" onclick="switchImg(this,'assets/Layout/alibaba/Image/cloth/Bitmap (2).png')"/>
+        <img role="listitem" class="thumb" src="assets/Layout/alibaba/Image/cloth/image 24.png" alt="Product view 4" onclick="switchImg(this,'assets/Layout/alibaba/Image/cloth/image 24.png')"/>
+        <img role="listitem" class="thumb" src="assets/Layout/alibaba/Image/cloth/image 26.png" alt="Product view 5" onclick="switchImg(this,'assets/Layout/alibaba/Image/cloth/image 26.png')"/>
+        <img role="listitem" class="thumb" src="assets/Layout/alibaba/Image/cloth/image 30.png" alt="Product view 6" onclick="switchImg(this,'assets/Layout/alibaba/Image/cloth/image 30.png')"/>
+      </div>
+      <figcaption class="visually-hidden">Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle – product images</figcaption>
+    </figure>
+
+    <!-- PRODUCT INFO -->
+    <div class="pd-info">
+      <div class="in-stock"><i class="fa-solid fa-check"></i> In stock</div>
+      <h1 class="pd-title">Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h1>
+      <div class="pd-meta">
+        <span class="stars" aria-label="Rating: 9.3 out of 10">★★★★★</span>
+        <span class="pd-rating-num">9.3</span>
+        <span class="sep">|</span>
+        <i class="fa-regular fa-comment" aria-hidden="true"></i>
+        <span>32 reviews</span>
+        <span class="sep">|</span>
+        <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+        <span>154 sold</span>
+      </div>
+      <div class="price-tiers" role="list" aria-label="Bulk pricing tiers">
+        <div class="tier active" role="listitem"><div class="tier-price">$98.00</div><div class="tier-qty">50–100 pcs</div></div>
+        <div class="tier" role="listitem"><div class="tier-price">$90.00</div><div class="tier-qty">100–700 pcs</div></div>
+        <div class="tier" role="listitem"><div class="tier-price">$78.00</div><div class="tier-qty">700+ pcs</div></div>
+      </div>
+      <table class="specs-tbl" aria-label="Product specifications">
+        <tr><td>Price:</td><td>Negotiable</td></tr>
+        <tr><td>Type:</td><td>Classic shoes</td></tr>
+        <tr><td>Material:</td><td>Plastic material</td></tr>
+        <tr><td>Design:</td><td>Modern nice</td></tr>
+        <tr><td>Customization:</td><td>Customized logo and design custom packages</td></tr>
+        <tr><td>Protection:</td><td>Refund Policy</td></tr>
+        <tr><td>Warranty:</td><td>2 years full warranty</td></tr>
+      </table>
+    </div>
+
+    <!-- SUPPLIER SIDEBAR -->
+    <aside class="pd-side" aria-label="Supplier information">
+      <div class="supplier-box">
+        <div class="sup-avatar" aria-hidden="true">R</div>
+        <div>
+          <div class="sup-label">Supplier</div>
+          <div class="sup-name">Guanjoi Trading LLC</div>
+        </div>
+      </div>
+      <div class="sup-details">
+        <div class="sup-row"><img src="assets/Layout1/Image/flags/DE@2x.png" alt="Germany flag"/> Germany, Berlin</div>
+        <div class="sup-row"><i class="fa-solid fa-circle-check sup-verified" aria-hidden="true"></i> Verified Seller</div>
+        <div class="sup-row"><i class="fa-solid fa-globe sup-global" aria-hidden="true"></i> Worldwide shipping</div>
+      </div>
+      <button class="btn-blue btn-full sup-btn">Send inquiry</button>
+      <button class="btn-ob btn-full sup-btn-profile">Seller's profile</button>
+      <div class="save-later"><i class="fa-regular fa-heart"></i> Save for later</div>
+    </aside>
+
+  </div><!-- end pd-main -->
+
+  <!-- TABS + YOU MAY LIKE -->
+  <div class="pd-bottom">
+
+    <!-- PRODUCT TABS -->
+    <div class="tabs-box">
+      <div class="tabs-nav" role="tablist" aria-label="Product information tabs">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="desc" onclick="switchTab(this,'desc')">Description</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="reviews" onclick="switchTab(this,'reviews')">Reviews</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="shipping" onclick="switchTab(this,'shipping')">Shipping</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="seller" onclick="switchTab(this,'seller')">About seller</button>
+      </div>
+      <div id="desc" class="tab-pane active" role="tabpanel">
+        <p class="tab-body-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        <p class="tab-body-text">Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <table class="desc-tbl">
+          <tr><td>Model</td><td>#8786867</td></tr>
+          <tr><td>Style</td><td>Classic style</td></tr>
+          <tr><td>Certificate</td><td>ISO-898921212</td></tr>
+          <tr><td>Size</td><td>34mm x 450mm x 19mm</td></tr>
+          <tr><td>Memory</td><td>36GB RAM</td></tr>
+        </table>
+        <ul class="feat-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Some great feature name here</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Lorem ipsum dolor sit amet, consectetur</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Duis aute irure dolor in reprehenderit</li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i> Some great feature name here</li>
+        </ul>
+      </div>
+      <div id="reviews" class="tab-pane" role="tabpanel"><p class="tab-empty">Reviews section coming soon.</p></div>
+      <div id="shipping" class="tab-pane" role="tabpanel"><p class="tab-empty">Shipping information coming soon.</p></div>
+      <div id="seller" class="tab-pane" role="tabpanel"><p class="tab-empty">About seller coming soon.</p></div>
+    </div>
+
+    <!-- YOU MAY LIKE -->
+    <div class="you-may">
+      <h4>You may like</h4>
+      <div class="maybe-list">
+        <a href="product.html" class="maybe-item"><img src="assets/Layout/alibaba/Image/cloth/Bitmap (2).png" alt="Men Blazers Sets Elegant Formal"/><div><p>Men Blazers Sets Elegant Formal</p><small>$7.00 – $99.50</small></div></a>
+        <a href="product.html" class="maybe-item"><img src="assets/Layout/alibaba/Image/cloth/Bitmap.png" alt="Men Shirt Sleeve Polo Contrast"/><div><p>Men Shirt Sleeve Polo Contrast</p><small>$7.00 – $99.50</small></div></a>
+        <a href="product.html" class="maybe-item"><img src="assets/Image/tech/image 23.png" alt="Apple Watch Series Space Gray"/><div><p>Apple Watch Series Space Gray</p><small>$7.00 – $99.50</small></div></a>
+        <a href="product.html" class="maybe-item"><img src="assets/Layout/alibaba/Image/cloth/image 24.png" alt="Basketball Crew Socks Long Stuff"/><div><p>Basketball Crew Socks Long Stuff</p><small>$7.00 – $99.50</small></div></a>
+        <a href="product.html" class="maybe-item"><img src="assets/Layout/alibaba/Image/cloth/image 26.png" alt="New Summer Men's T-Shirts"/><div><p>New Summer Men's castrol T-Shirts</p><small>$7.00 – $99.50</small></div></a>
+      </div>
+    </div>
+
+  </div><!-- end pd-bottom -->
+
+  <!-- RELATED PRODUCTS -->
+  <section class="related-sec" aria-label="Related products">
+    <h3>Related products</h3>
+    <div class="related-grid">
+      <a href="product.html" class="rel-card"><img src="assets/Image/tech/image 85.png" alt="Xiaomi Redmi 8 Original"/><div class="rel-name">Xiaomi Redmi 8 Original</div><div class="rel-price">$32.00–$40.00</div></a>
+      <a href="product.html" class="rel-card"><img src="assets/Image/tech/image 23.png" alt="Apple Watch Smartwatch"/><div class="rel-name">Apple Watch Smartwatch</div><div class="rel-price">$32.00–$40.00</div></a>
+      <a href="product.html" class="rel-card"><img src="assets/Image/tech/image 33.png" alt="Sony Wireless Headphones"/><div class="rel-name">Sony Wireless Headphones</div><div class="rel-price">$32.00–$40.00</div></a>
+      <a href="product.html" class="rel-card"><img src="assets/Layout/alibaba/Image/cloth/2 1.png" alt="Slim Muscle T-shirt"/><div class="rel-name">Slim Muscle T-shirt</div><div class="rel-price">$32.00–$40.00</div></a>
+      <a href="product.html" class="rel-card"><img src="assets/Image/tech/image 34.png" alt="Electric Kettle Modern"/><div class="rel-name">Electric Kettle Modern</div><div class="rel-price">$32.00–$40.00</div></a>
+      <a href="product.html" class="rel-card"><img src="assets/Image/interior/image 93.png" alt="Coffee Maker Premium"/><div class="rel-name">Coffee Maker Premium</div><div class="rel-price">$32.00–$40.00</div></a>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <div class="promo-banner">
+    <div>
+      <h3>Super discount on more than 100 USD</h3>
+      <p>Have you ever finally just write dummy info</p>
+    </div>
+    <button class="btn-orange">Shop now</button>
+  </div>
+
+</main><!-- end pd-wrap -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-newsletter">
+    <h3>Subscribe on our newsletter</h3>
+    <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+    <form class="newsletter-form" onsubmit="return false">
+      <input type="email" placeholder="✉  Email"/>
+      <button>Subscribe</button>
+    </form>
+  </div>
+  <div class="footer-main">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/Layout/Brand/logo-colored.png" alt="Brand"/>
+        <p>Best information about the company goes here but now lorem ipsum is</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>About</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+      <div class="footer-col"><h4>Partnership</h4><ul><li><a href="#">About Us</a></li><li><a href="#">Find store</a></li><li><a href="#">Categories</a></li><li><a href="#">Blogs</a></li></ul></div>
+      <div class="footer-col"><h4>Information</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Money Refund</a></li><li><a href="#">Shipping</a></li><li><a href="#">Contact us</a></li></ul></div>
+      <div class="footer-col"><h4>For users</h4><ul><li><a href="#">Login</a></li><li><a href="#">Register</a></li><li><a href="#">Settings</a></li><li><a href="#">My Orders</a></li></ul></div>
+      <div class="footer-app">
+        <h4>Get app</h4>
+        <div class="app-btn"><i class="fa-brands fa-apple"></i><div><small>Download on the</small><strong>App Store</strong></div></div>
+        <div class="app-btn"><i class="fa-brands fa-google-play"></i><div><small>GET IT ON</small><strong>Google Play</strong></div></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2023 Ecommerce.</span>
+      <div class="lang"><img src="assets/Layout1/Image/flags/DE@2x.png" alt="Language flag"/> English &nbsp;▾</div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
